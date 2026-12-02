@@ -22,3 +22,5 @@ App Purpose, Target Audience, Problem Solved, and Value Provided
 - None. DoReKeys functions identically across all countries and regions worldwide, and includes built-in support for both Letter notation (C, D, E) and Solfège notation (Do, Re, Mi) for international music students.
 6. Regulated Industry / Protected Third-Party Material
 - Not applicable. DoReKeys does not operate in a regulated industry and contains no third-party copyrighted or licensed content. All code, synthesized audio, and educational materials are original.
+
+Download here: https://apps.apple.com/ro/app/dorekeys/id6827933498
